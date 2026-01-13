@@ -1,0 +1,10 @@
+metric,value,unit
+simulation_duration,5,seconds
+box_start_height,1.0,meters
+box_final_height,0.14998923177011883,meters
+expected_final_height,0.15,meters
+height_error,1.0768229881163993e-05,meters
+final_velocity,9.105732608101896e-06,m/s
+max_velocity,4.003904995786799,m/s
+settled,yes,boolean
+glitches,0,count
